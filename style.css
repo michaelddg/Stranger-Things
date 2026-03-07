@@ -369,7 +369,7 @@ footer{
         align-items: center;
 
         svg{
-            width: 40vw;
+            width: 80vw;
             height: auto;
 
             path{
@@ -384,9 +384,11 @@ footer{
     .hero{
         flex-direction: column;
         padding: 26% 4vw 0;
+        position: relative;
         
          .hero-left, .hero-right{
             width: 100%;
+            z-index: 3;
         }
 
         .hero-left{
@@ -412,7 +414,7 @@ footer{
     }
         
     .cities{
-        margin-top: 80px;
+        padding-top: 80px;
         flex-direction: column;
         position: relative;
 
