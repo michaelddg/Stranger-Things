@@ -388,10 +388,10 @@ footer{
         
          .hero-left, .hero-right{
             width: 100%;
-            z-index: 3;
         }
 
         .hero-left{
+            z-index: 3;
             h3, h1{
                 text-align: center;
             }
@@ -403,6 +403,7 @@ footer{
 
         .hero-right{
             align-items: start;
+            z-index: 3;
 
             p{
                 font-size: 5.5vw;
