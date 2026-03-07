@@ -4,6 +4,8 @@
 <h2>Página de divulgação da serie Stranger Things</h2>
 <br>
 <br>
+<img src="https://github.com/michaelddg/Stranger-Things/blob/main/assets/MOCKUP.webp?raw=true"/>
+<br>
 <h3>Sobre o projeto</h3>
 <br>
 <p>Este projeto é uma landing page inspirada na série Stranger Things, criada para divulgar as cidades onde ocorrerão eventos de lançamento da série. A página apresenta uma interface temática com animações e interações que remetem ao universo da série. O desenvolvimento foi realizado utilizando HTML, CSS, JavaScript e GSAP para criar animações dinâmicas e uma experiência visual mais imersiva.</p>
